@@ -24,14 +24,15 @@ const Login = () => {
     }
 
     if(loading){
-        return (<main className="animated-login-page"><div className="loader">Loading.......</div></main>)
+        return (<main className="animated-login-page dramatic-page"><div className="loader">Loading.......</div></main>)
     }
 
     return (
-        <main className="animated-login-page">
+        <main className="animated-login-page dramatic-page">
             <div className="bg-circles">
                 <div className="circle circle-1"></div>
                 <div className="circle circle-2"></div>
+                <div className="circle circle-3"></div>
             </div>
             <div className={`form-container ${focusedInput ? `focus-${focusedInput}` : ''}`}>
                 <h1>Welcome Back</h1>
