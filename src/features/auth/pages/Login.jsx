@@ -35,6 +35,7 @@ const Login = () => {
                 <div className="circle circle-3"></div>
             </div>
             <div className={`form-container ${focusedInput ? `focus-${focusedInput}` : ''}`}>
+                <h1>Ironman</h1>
                 <h1>Welcome Back</h1>
                 <form onSubmit={handleSubmit}>
                     <div className={`input-group ${focusedInput === 'email' ? 'focused' : ''} ${email ? 'has-value' : ''}`}>
